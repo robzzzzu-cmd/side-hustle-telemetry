@@ -5,7 +5,7 @@
     "placeName": "Build your AI Datacentre",
     "currentCcu": 0,
     "dailyVisits": 0,
-    "totalVisits": 2385,
+    "totalVisits": 2395,
     "avgVisitDurationSeconds": 610,
     "estimatedD1Retention": 17.8,
     "robuxRevenueDaily": 3200,
@@ -13,7 +13,7 @@
     "activeServerCount": 0,
     "crashRatePercent": 0.05,
     "isMock": false,
-    "collectedAt": "2026-12-11T03:59:51.085Z"
+    "collectedAt": "2026-12-11T20:32:16.579Z"
   },
   "webHealth": {
     "endpoints": [
@@ -26,7 +26,7 @@
         "sslDaysRemaining": 50,
         "sslExpiryDate": "2027-01-31T01:25:29.000Z",
         "error": null,
-        "timestamp": "2026-12-11T03:59:51.117Z"
+        "timestamp": "2026-12-11T20:32:16.844Z"
       }
     ],
     "totalMonitored": 1,
@@ -35,7 +35,7 @@
     "downCount": 0,
     "avgLatencyMs": 397,
     "hasOutages": false,
-    "collectedAt": "2026-12-11T03:59:51.117Z",
+    "collectedAt": "2026-12-11T20:32:16.844Z",
     "uptimePercent": 100
   },
   "searchConsole": {
@@ -116,7 +116,7 @@
         "recommendedAction": "Rewrite <title> with high-intent hook and update meta description to target >3.0% CTR (Currently 1.4% on 980 imp)."
       }
     ],
-    "collectedAt": "2026-12-11T03:59:50.695Z",
+    "collectedAt": "2026-12-11T20:32:16.340Z",
     "isMock": true
   },
   "growthAudit": {
