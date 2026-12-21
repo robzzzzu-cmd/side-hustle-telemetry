@@ -13,7 +13,7 @@
     "activeServerCount": 0,
     "crashRatePercent": 0.05,
     "isMock": false,
-    "collectedAt": "2026-12-21T00:55:56.815Z"
+    "collectedAt": "2026-12-21T06:38:46.320Z"
   },
   "webHealth": {
     "endpoints": [
@@ -21,21 +21,21 @@
         "url": "https://www.tradeopportunities.trade/#opportunities",
         "status": "HEALTHY",
         "statusCode": 200,
-        "responseTimeMs": 574,
+        "responseTimeMs": 640,
         "sslValid": true,
-        "sslDaysRemaining": 41,
+        "sslDaysRemaining": 40,
         "sslExpiryDate": "2027-01-31T01:25:29.000Z",
         "error": null,
-        "timestamp": "2026-12-21T00:55:57.279Z"
+        "timestamp": "2026-12-21T06:38:46.735Z"
       }
     ],
     "totalMonitored": 1,
     "healthyCount": 1,
     "degradedCount": 0,
     "downCount": 0,
-    "avgLatencyMs": 574,
+    "avgLatencyMs": 640,
     "hasOutages": false,
-    "collectedAt": "2026-12-21T00:55:57.279Z",
+    "collectedAt": "2026-12-21T06:38:46.735Z",
     "uptimePercent": 100
   },
   "searchConsole": {
@@ -116,7 +116,7 @@
         "recommendedAction": "Rewrite <title> with high-intent hook and update meta description to target >3.0% CTR (Currently 1.4% on 980 imp)."
       }
     ],
-    "collectedAt": "2026-12-21T00:55:56.614Z",
+    "collectedAt": "2026-12-21T06:38:46.060Z",
     "isMock": true
   },
   "growthAudit": {
